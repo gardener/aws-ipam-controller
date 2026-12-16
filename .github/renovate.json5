@@ -126,7 +126,6 @@
         'github.com/modern-go/concurrent',
         'github.com/modern-go/reflect2',
         'github.com/munnerz/goautoneg',
-        'github.com/onsi/gomega',
         'github.com/pandatix/go-abnf',
         'github.com/pmezard/go-difflib',
         'github.com/prometheus/client_golang',
