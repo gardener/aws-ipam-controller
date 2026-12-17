@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.16
 	github.com/aws/aws-sdk-go-v2/credentials v1.20.16
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.8
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.1
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.356.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.51.9
 	github.com/gardener/gardener v1.156.0
 	github.com/gardener/gardener/hack/tools v1.156.0
@@ -23,6 +23,8 @@ require (
 	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
 	sigs.k8s.io/controller-runtime v0.25.3
 )
+
+tool github.com/gardener/gardener/hack/generators/extension-generator
 
 require (
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18 // indirect
