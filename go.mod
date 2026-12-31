@@ -3,11 +3,11 @@ module github.com/gardener/aws-ipam-controller
 go 1.27.3
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.4
+	github.com/aws/aws-sdk-go-v2 v1.51.5
 	github.com/aws/aws-sdk-go-v2/config v1.33.16
 	github.com/aws/aws-sdk-go-v2/credentials v1.20.16
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.8
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.2
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.3
 	github.com/aws/aws-sdk-go-v2/service/sts v1.51.9
 	github.com/gardener/gardener v1.156.1
 	github.com/gardener/gardener/hack/tools v1.156.1
@@ -27,11 +27,11 @@ require (
 tool github.com/gardener/gardener/hack/generators/extension-generator
 
 require (
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.22 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.22 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.23 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.23 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.11 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.34 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.22 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.23 // indirect
 	github.com/aws/aws-sdk-go-v2/service/signin v1.12.4 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.4 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.4 // indirect
